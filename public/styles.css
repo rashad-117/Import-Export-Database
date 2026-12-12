@@ -1,0 +1,9 @@
+body{font-family: Arial, sans-serif; background:#f5f6fa;}
+.container{max-width:1000px;margin:40px auto;background:#fff;padding:20px;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,0.05)}
+form{display:flex;flex-direction:column;gap:8px;max-width:320px}
+input,button,select{padding:8px;border:1px solid #ddd;border-radius:4px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+#tableArea{margin-top:12px}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #eee;padding:8px;text-align:left}
+.controls{display:flex;gap:8px}

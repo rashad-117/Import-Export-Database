@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Dashboard</h1>
+      <nav>
+        <button onclick="openTable('customers')">Customers</button>
+        <button onclick="openTable('products')">Products</button>
+        <button onclick="openTable('orders')">Orders</button>
+        <button onclick="openTable('orderDetails')">Order Details</button>
+        <button onclick="openTable('payments')">Payments</button>
+        <button onclick="openTable('shipments')">Shipments</button>
+      </nav>
+      <div id="controls">
+        <button id="exportCsv">Export CSV</button>
+        <button id="exportPdf">Export PDF</button>
+        <button id="logout">Logout</button>
+      </div>
+      <div id="tableArea"></div>
+    </div>
+    <script src="/app.js"></script>
+  </body>
+</html>
